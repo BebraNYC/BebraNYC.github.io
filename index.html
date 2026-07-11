@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BetterLoot Configurator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>BetterLoot Configurator</h1>
+    <div class="controls">
+      <button id="newProject">Новый конфиг</button>
+      <button id="importBtn">Импорт JSON</button>
+      <input type="file" id="fileInput" accept=".json" style="display:none"/>
+      <button id="saveLocal">Сохранить (localStorage)</button>
+      <button id="loadLocal">Загрузить (localStorage)</button>
+      <button id="exportBtn">Экспорт JSON</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="left">
+      <div class="searchWrap">
+        <input id="search" placeholder="Поиск предметов (имя или shortname)" />
+        <select id="categoryFilter">
+          <option value="">Все категории</option>
+        </select>
+        <button id="showAll">Показать все</button>
+      </div>
+
+      <div id="itemsList" class="itemsList"></div>
+
+      <div class="addArea">
+        <h3>Добавить предмет в библиотеку</h3>
+        <input id="new_displayname" placeholder="Название (display name)" />
+        <input id="new_shortname" placeholder="Shortname (например: m14)" />
+        <input id="new_category" placeholder="Категория (например: weapons)" />
+        <button id="addItemBtn">Добавить в библиотеку</button>
+      </div>
+    </section>
+
+    <section class="right">
+      <div class="projectHeader">
+        <h2>Конфиг проекта</h2>
+        <button id="addCategory">Добавить категорию</button>
+      </div>
+
+      <div id="project" class="project"></div>
+
+      <div class="projectActions">
+        <button id="applyAllDefaults">Применить дефолты к выбранным</button>
+        <button id="clearProject">Очистить проект</button>
+      </div>
+
+      <div class="help">
+        <h4>Подсказки</h4>
+        <ul>
+          <li>Поиск позволяет найти items по displayname или shortname.</li>
+          <li>Добавляйте свои shortname если плагин использует другие имена.</li>
+          <li>Экспорт даёт JSON с вашим конфигом — его нужно подправить под формат вашего BetterLoot если требуется.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Скачать, хостить на GitHub Pages или запускать локально (python -m http.server). Сделано для быстрой генерации конфигов. Вы можете дополнять items.json своими предметами.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

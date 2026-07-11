@@ -1,0 +1,16 @@
+[
+  {"display":"M4", "short":"rifle.ak", "category":"weapons"},
+  {"display":"LR-300", "short":"rifle.lr", "category":"weapons"},
+  {"display":"M14", "short":"m14", "category":"weapons"},
+  {"display":"P250", "short":"pistol.p250", "category":"weapons"},
+  {"display":"Rocket", "short":"ammo.rocket", "category":"ammo"},
+  {"display":"Rocket Launcher", "short":"rocketlauncher", "category":"weapons"},
+  {"display":"Kevlar Helmet", "short":"kevlar.helmet", "category":"armor"},
+  {"display":"Kevlar Vest", "short":"kevlar.vest", "category":"armor"},
+  {"display":"Metal Chestplate", "short":"metal.plate.torso", "category":"armor"},
+  {"display":"Army Shirt", "short":"armorshirt", "category":"clothes"},
+  {"display":"Army Pants", "short":"armypants", "category":"clothes"},
+  {"display":"Scrap Backpack", "short":"backpack.salvaged", "category":"containers"},
+  {"display":"Medical Syringe", "short":"syringe.medical", "category":"medical"},
+  {"display":"Bandage", "short":"bandage", "category":"medical"}
+]
