@@ -4,7 +4,7 @@ using Oxide.Core.Libraries.Covalence;
 
 namespace Oxide.Plugins
 {
-    [Info("Give", "CustomDev", "1.0.1")]
+    [Info("Give", "CustomDev", "1.0.2")]
     [Description("Выдача предметов себе или другим игрокам через консоль/чат по привилегии.")]
     public class Give : RustPlugin
     {
@@ -68,7 +68,12 @@ namespace Oxide.Plugins
                 return;
             }
 
-            HandleGive(player, arg.Args ?? new string[0], arg);
+            string fullString = arg.FullString ?? string.Empty;
+            string[] parsedArgs = fullString.Length > 0
+                ? fullString.Split(new[] { ' ' }, System.StringSplitOptions.RemoveEmptyEntries)
+                : new string[0];
+
+            HandleGive(player, parsedArgs, arg);
         }
 
         #endregion
